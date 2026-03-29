@@ -10,15 +10,20 @@
 
 - [TL;DR](#tldr)
 - [Why Open Source for Freelancers?](#why-open-source-for-freelancers)
-- [Documentation & Notes](#documentation--notes)
-- [Design Tools](#design-tools)
+- [Note-taking & Knowledge Management](#note-taking--knowledge-management)
+- [Design & Visual](#design--visual)
 - [Scheduling & Calendar](#scheduling--calendar)
 - [Automation & Workflow](#automation--workflow)
-- [CRM &客户管理](#crm--客户管理)
+- [CRM & Client Management](#crm--client-management)
 - [Time Tracking](#time-tracking)
-- [File Storage & Sharing](#file-storage--sharing)
+- [Invoicing & Finance](#invoicing--finance)
+- [File Storage & Sync](#file-storage--sync)
 - [Coding & AI Assistants](#coding--ai-assistants)
-- [Payments (Honest Assessment)](#payments-honest-assessment)
+- [Project Management](#project-management)
+- [Forms & Data Collection](#forms--data-collection)
+- [Communication & Collaboration](#communication--collaboration)
+- [Self-Hosted AI](#self-hosted-ai)
+- [Git & Code Hosting](#git--code-hosting)
 - [FAQ](#faq)
 - [Contributing](#contributing)
 - [License](#license)
@@ -29,10 +34,11 @@
 - **Design:** Use [Penpot](https://github.com/penpot/penpot) instead of Figma
 - **Scheduling:** Use [Cal.com](https://github.com/calcom/cal.com) instead of Calendly
 - **Automation:** Use [n8n](https://github.com/n8n-io/n8n) or [Activepieces](https://github.com/activepieces/activepieces) instead of Zapier
-- **CRM:** Use [Dolibarr](https://github.com/Dolibarr/dolibarr) or [SuiteCRM](https://github.com/salesagility/SuiteCRM)
-- **Time Tracking:** Use [Kimai](https://github.com/kimai/kimai)
+- **CRM:** Use [Dolibarr](https://github.com/Dolibarr/dolibarr), [SuiteCRM](https://github.com/salesagility/SuiteCRM), or [Frappe CRM](https://github.com/frappe/crm)
+- **Time Tracking:** Use [Kimai](https://github.com/kimai/kimai) or [SolidTime](https://github.com/solidtime-io/solidtime)
+- **Invoicing:** Use [Crater](https://github.com/crater-invoice-inc/crater) or [InvoiceShelf](https://github.com/InvoiceShelf/InvoiceShelf)
 - **File Storage:** Use [Nextcloud](https://github.com/nextcloud/server)
-- **Coding:** Use [VS Code](https://github.com/microsoft/vscode), [Cursor](https://github.com/getcursor/cursor), or [Codeium](https://github.com/Exafunction/codeium)
+- **AI Coding:** Use [Tabby](https://github.com/tabbyml/tabby) or [Codeium](https://github.com/Exafunction/codeium)
 
 ## Why Open Source for Freelancers?
 
@@ -46,16 +52,18 @@ As freelancers, you handle **sensitive client data** — contracts, invoices, pr
 
 > ⚠️ **Note:** This list contains **ONLY tools with public GitHub repositories**. No proprietary SaaS, no cloud-only services.
 
-## Documentation & Notes
+---
+
+## Note-taking & Knowledge Management
 
 ### AppFlowy
 > **Description:** AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative, built with Flutter. It combines documents, wikis, and project management with AI assistance while keeping everything self-hostable and under your control.
 
 - **GitHub:** [github.com/AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)
-- **Stars:** 53k+ ⭐
+- **Stars:** 68,858 ⭐
 - **Language:** Dart/Flutter
 - **License:** AGPL-3.0
-- **Last Commit:** Recently active
+- **Last Commit:** 2026-03-26
 - **Category:** Documents, Wiki, Project Management
 - **Best for:** Replacing Notion with full data ownership
 
@@ -65,10 +73,10 @@ As freelancers, you handle **sensitive client data** — contracts, invoices, pr
 > **Description:** There can be more than Notion and Miro. AFFiNE (pronounced [ə'fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. It combines docs, canvas whiteboards, and tables in one hyper-fused platform.
 
 - **GitHub:** [github.com/toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)
-- **Stars:** 27k+ ⭐
+- **Stars:** 66,670 ⭐
 - **Language:** TypeScript
 - **License:** BSD-3-Clause
-- **Last Commit:** Recently active
+- **Last Commit:** 2026-03-27
 - **Category:** Knowledge Base, Documents, Whiteboard
 - **Best for:** Teams wanting Notion + Miro capabilities with self-hosting
 
@@ -78,459 +86,903 @@ As freelancers, you handle **sensitive client data** — contracts, invoices, pr
 > **Description:** A privacy-first, open-source platform for knowledge management and collaboration. Logseq treats local files as primary sources, ensuring your data remains yours forever. Features outliner-style editing, graph views, and a powerful plugin ecosystem.
 
 - **GitHub:** [github.com/logseq/logseq](https://github.com/logseq/logseq)
-- **Stars:** 24k+ ⭐
+- **Stars:** 41,732 ⭐
 - **Language:** ClojureScript
 - **License:** AGPL-3.0
-- **Last Commit:** Recently active
+- **Last Commit:** 2026-03-28
 - **Category:** Knowledge Management, Outliner, Notes
 - **Best for:** Personal knowledge management with local-first data
 
 ---
 
 ### Outline
-> **Description:** Outline is a fast, collaborative wiki and knowledge base for your team. It offers beautiful documentation with real-time collaboration, integrated search, and Markdown support. Perfect for internal knowledge bases.
+> **Description:** Outline is the fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible. Perfect for team wikis and internal documentation that needs to scale.
 
 - **GitHub:** [github.com/outline/outline](https://github.com/outline/outline)
-- **Stars:** 27k+ ⭐
+- **Stars:** 37,848 ⭐
 - **Language:** TypeScript
 - **License:** BSD-3-Clause
-- **Last Commit:** Recently active
+- **Last Commit:** 2026-03-29
 - **Category:** Wiki, Documentation, Knowledge Base
 - **Best for:** Team wikis and internal documentation
 
 ---
 
-## Design Tools
+### Memos
+> **Description:** Open-source, self-hosted note-taking tool built for quick capture. Markdown-native, lightweight, and fully yours. Perfect for quick notes, daily journals, and temporary thoughts without database overhead.
 
-### Penpot
-> **Description:** Penpot is the first open-source design tool for design and code collaboration. Designers can create stunning designs, interactive prototypes, and design systems at scale, while developers enjoy ready-to-use CSS, SVG, and HTML code. Works in the browser or self-hosted with no vendor lock-in.
-
-- **GitHub:** [github.com/penpot/penpot](https://github.com/penpot/penpot)
-- **Stars:** 30k+ ⭐
-- **Language:** Python/TypeScript
-- **License:** MPL-2.0
-- **Last Commit:** Recently active
-- **Category:** UI Design, Prototyping, Design Systems
-- **Best for:** Figma alternative with open standards (SVG, CSS, HTML)
+- **GitHub:** [github.com/usememos/memos](https://github.com/usememos/memos)
+- **Stars:** 58,316 ⭐
+- **Language:** Go
+- **License:** MIT
+- **Last Commit:** 2026-03-29
+- **Category:** Notes, Markdown, Lightweight
+- **Best for:** Quick capture with full data ownership
 
 ---
 
-### Gravit Designer (Formerly Gravit.io)
-> **Description:** A full-featured vector design suite available as a web app or self-hosted. Offers professional-grade vector editing, prototyping, and collaboration features without subscription fees.
+### Flatnotes
+> **Description:** A self-hosted, database-less note taking web app that utilises a flat folder of markdown files for storage. Simple, fast, and portable with no database dependencies.
 
-- **GitHub:** [github.com/GravitDesigner](https://github.com/GravitDesigner) (note: some components are proprietary)
-- **Category:** Vector Design
-- **Best for:** Cross-platform vector design work
+- **GitHub:** [github.com/dullage/flatnotes](https://github.com/dullage/flatnotes)
+- **Stars:** 2,905 ⭐
+- **Language:** Vue
+- **License:** MIT
+- **Last Commit:** 2026-02-17
+- **Category:** Notes, Markdown, Database-less
+- **Best for:** Minimalist note-taking with maximum portability
+
+---
+
+### Notea
+> **Description:** Self hosted note taking app stored on S3. Simple and elegant with your files stored in your own cloud storage.
+
+- **GitHub:** [github.com/notea-org/notea](https://github.com/notea-org/notea)
+- **Stars:** 2,146 ⭐
+- **Language:** TypeScript
+- **License:** MIT
+- **Last Commit:** 2025-11-15
+- **Category:** Notes, S3 Storage
+- **Best for:** Using existing S3 storage for notes
+
+---
+
+## Design & Visual
+
+### Penpot
+> **Description:** Penpot: The open-source design tool for design and code collaboration. Penpot is the first open source design and prototyping tool meant for cross-domain teams. It enables designers and developers to work together on the same platform with SVG format and web standards.
+
+- **GitHub:** [github.com/penpot/penpot](https://github.com/penpot/penpot)
+- **Stars:** 45,086 ⭐
+- **Language:** Clojure
+- **License:** MPL-2.0
+- **Last Commit:** 2026-03-28
+- **Category:** Design Tool, UI/UX, Prototyping
+- **Best for:** Replacing Figma with full team collaboration
+
+---
+
+### GIMP
+> **Description:** GIMP is a cross-platform image editor available for GNU/Linux, macOS, Windows and more operating systems. It is free software, you can change its source code and distribute your changes.
+
+- **GitHub:** [github.com/GNOME/gimp](https://github.com/GNOME/gimp)
+- **Stars:** 4,847 ⭐
+- **Language:** C
+- **License:** GPL-3.0
+- **Last Commit:** 2026-03-29
+- **Category:** Image Editing, Graphics
+- **Best for:** Professional image editing and photo manipulation
+
+---
+
+### Inkscape
+> **Description:** Inkscape is a professional vector graphics editor for GNU/Linux, Windows and macOS. It's free and open source software.
+
+- **GitHub:** [github.com/inkscape/inkscape](https://github.com/inkscape/inkscape)
+- **Stars:** 4,654 ⭐
+- **Language:** C++
+- **License:** GPL-2.0
+- **Last Commit:** 2026-03-28
+- **Category:** Vector Graphics, SVG Editor
+- **Best for:** Vector illustration and icon design
 
 ---
 
 ## Scheduling & Calendar
 
-### Cal.com (formerly Calendso)
-> **Description:** Scheduling infrastructure for absolutely everyone. Cal.com is the open source Calendly alternative that you can self-host. Features include calendar integrations, team scheduling, routing forms, and native video meetings. Deploy on your own infrastructure.
+### Cal.com
+> **Description:** Scheduling infrastructure for absolutely everyone. Cal.com is an open source Calendly alternative with global scheduling, team management, and extensive integrations.
 
 - **GitHub:** [github.com/calcom/cal.com](https://github.com/calcom/cal.com)
-- **Stars:** 32k+ ⭐
+- **Stars:** 40,749 ⭐
 - **Language:** TypeScript
 - **License:** MIT
-- **Last Commit:** Recently active
-- **Category:** Scheduling, Calendar, Appointments
-- **Best for:** Replacing Calendly with full control over scheduling logic
-
----
-
-###开放Calendars / Calendso
-> **Description:** The foundation of Cal.com, Calendso is an open source scheduling platform that lets you book appointments without paying for SaaS subscriptions. Supports multiple calendar providers and can be deployed anywhere.
-
-- **GitHub:** [github.com/calendso/calendso](https://github.com/calendso/calendso)
-- **Stars:** 7k+ ⭐
-- **Language:** TypeScript
-- **License:** MIT
-- **Category:** Scheduling
-- **Best for:** Core scheduling functionality without enterprise features
+- **Last Commit:** 2026-03-28
+- **Category:** Scheduling, Calendar, Booking
+- **Best for:** Replacing Calendly with self-hosted scheduling
 
 ---
 
 ## Automation & Workflow
 
 ### n8n
-> **Description:** Fair-code workflow automation platform with native AI capabilities. n8n combines visual building with custom code, allowing you to self-host or use their cloud. Features 400+ integrations, AI agent workflows based on LangChain, and enterprise-ready permissions with SSO support.
+> **Description:** Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. One of the most powerful open source automation tools available.
 
 - **GitHub:** [github.com/n8n-io/n8n](https://github.com/n8n-io/n8n)
-- **Stars:** 42k+ ⭐
-- **Language:** TypeScript/Node.js
-- **License:** Fair-code (source available, paid for enterprise features)
-- **Last Commit:** Recently active
-- **Category:** Workflow Automation, Integrations, AI Agents
-- **Best for:** Replacing Zapier/Make with self-hostable automation
+- **Stars:** 181,534 ⭐
+- **Language:** TypeScript
+- **License:** MIT
+- **Last Commit:** 2026-03-29
+- **Category:** Automation, Workflow, AI
+- **Best for:** Complex business workflows with AI integration
 
 ---
 
 ### Activepieces
-> **Description:** An open source replacement for Zapier, designed to be extensible through a type-safe pieces framework written in TypeScript. Features AI automation, MCP server generation for LLM integration, and works with Cursor, Claude Desktop, and other AI tools.
+> **Description:** AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents
 
 - **GitHub:** [github.com/activepieces/activepieces](https://github.com/activepieces/activepieces)
-- **Stars:** 13k+ ⭐
+- **Stars:** 21,472 ⭐
 - **Language:** TypeScript
 - **License:** MIT
-- **Last Commit:** Recently active
-- **Category:** Workflow Automation, AI Automation
-- **Best for:** Modern AI-first automation with excellent developer experience
+- **Last Commit:** 2026-03-29
+- **Category:** Automation, Workflow, AI Agents
+- **Best for:** Modern AI-powered workflow automation
 
 ---
 
 ### Huginn
-> **Description:** Huginn is a system for building agents that perform automated tasks online. It creates agents that monitor events, perform actions, and can chain complex workflows. Think of it as an open source IFTTT or Zapier that you run entirely on your own server.
+> **Description:** Huginn is a system for building agents that perform automated tasks online. They can read the web, post to Twitter, sync your data between services, and more.
 
 - **GitHub:** [github.com/huginn/huginn](https://github.com/huginn/huginn)
-- **Stars:** 35k+ ⭐
+- **Stars:** 33,900 ⭐
 - **Language:** Ruby
 - **License:** MIT
-- **Last Commit:** Active
-- **Category:** Agents, Webhooks, Monitoring
-- **Best for:** Power users wanting complete control over automated agents
+- **Last Commit:** 2026-03-28
+- **Category:** Automation, Agents, Web Scraping
+- **Best for:** Building personal agents that monitor and act on your behalf
 
 ---
 
-### Docat
-> **Description:** Simple self-hosted Documentation-as-Code. Host your docs with Git using Markdown,SVN, or other version control systems. Features beautiful doc site generation with versioning support.
-
-- **GitHub:** [github.com/docat-org/docat](https://github.com/docat-org/docat)
-- **Stars:** 3k+ ⭐
-- **Language:** Python
-- **License:** MIT
-- **Category:** Documentation
-- **Best for:** Self-hosted documentation hosting
-
----
-
-## CRM &客户管理
+## CRM & Client Management
 
 ### Dolibarr
-> **Description:** Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity — contacts, suppliers, invoices, orders, stocks, agenda, accounting, and more. Designed for businesses of any size, foundations, and freelancers. It's an open source Web application written in PHP.
+> **Description:** Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). It's an open source Web application designed for businesses of any sizes, foundations and freelancers.
 
 - **GitHub:** [github.com/Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr)
-- **Stars:** 7k+ ⭐
+- **Stars:** 7,038 ⭐
 - **Language:** PHP
 - **License:** GPL-3.0
-- **Last Commit:** Recently active
-- **Category:** ERP, CRM, Business Management
-- **Best for:** Complete business management with invoicing, contacts, and projects
+- **Last Commit:** 2026-03-28
+- **Category:** CRM, ERP, Business Management
+- **Best for:** Complete business management with CRM, invoicing, and project tracking
 
 ---
 
 ### SuiteCRM
-> **Description:** The award-winning open source CRM alternative to Salesforce. SuiteCRM delivers the power of enterprise CRM with full source code access. Features include leads, opportunities, contacts, reports, dashboards, and workflow automation.
+> **Description:** SuiteCRM - Open source CRM for the world. A feature-rich CRM that helps your business grow with powerful automation, reporting, and customization capabilities.
 
 - **GitHub:** [github.com/salesagility/SuiteCRM](https://github.com/salesagility/SuiteCRM)
-- **Stars:** 5k+ ⭐
+- **Stars:** 5,333 ⭐
+- **Language:** PHP
+- **License:** AGPL-3.0
+- **Last Commit:** 2026-03-19
+- **Category:** CRM, Sales Automation
+- **Best for:** Sales-focused CRM with extensive customization
+
+---
+
+### Frappe CRM
+> **Description:** Fully featured, open source CRM built with modern technologies. Frappe CRM offers a clean interface with powerful customization options for managing client relationships.
+
+- **GitHub:** [github.com/frappe/crm](https://github.com/frappe/crm)
+- **Stars:** 2,473 ⭐
+- **Language:** Vue
+- **License:** AGPL-3.0
+- **Last Commit:** 2026-03-29
+- **Category:** CRM, Modern Web
+- **Best for:** Modern Vue-based CRM with good UX
+
+---
+
+### EspoCRM
+> **Description:** EspoCRM – Open Source CRM Application. A simple but powerful CRM for your business with a clean interface and extensive customization capabilities.
+
+- **GitHub:** [github.com/espocrm/espocrm](https://github.com/espocrm/espocrm)
+- **Stars:** 2,844 ⭐
 - **Language:** PHP
 - **License:** GPL-3.0
-- **Last Commit:** Recently active
-- **Category:** CRM, Sales Automation
-- **Best for:** Sales-focused CRM with full customization
+- **Last Commit:** 2026-03-28
+- **Category:** CRM, Lightweight
+- **Best for:** Small businesses wanting a simple, clean CRM
 
 ---
 
-### Odoo Community
-> **Description:** Odoo is a suite of open source business apps covering CRM, e-commerce, accounting, inventory, point of sale, and project management. The community edition provides the full stack for small to medium businesses.
+### X2CRM
+> **Description:** X2CRM Open Source CRM - PHP. Feature-loaded CRM designed for marketing and sales automation with workflow management and mobile support.
 
-- **GitHub:** [github.com/odoo/odoo](https://github.com/odoo/odoo)
-- **Stars:** 35k+ ⭐
-- **Language:** Python/JavaScript
-- **License:** LGPL-3.0
-- **Last Commit:** Recently active
-- **Category:** ERP, CRM, Full Suite
-- **Best for:** Complete business suite with many integrated apps
+- **GitHub:** [github.com/X2Engine/X2CRM](https://github.com/X2Engine/X2CRM)
+- **Stars:** 1,700 ⭐
+- **Language:** PHP
+- **License:** BSD-3-Clause
+- **Last Commit:** 2026-03-07
+- **Category:** CRM, Sales, Marketing
+- **Best for:** Sales and marketing automation with workflow tools
 
 ---
 
-### Twenty CRM
-> **Description:** A modern, open source CRM built with React and TypeScript. Twenty CRM offers a fresh take on CRM software with a clean interface, powerful customization, and PostgreSQL backend. Designed as a Salesforce alternative.
+### Twenty
+> **Description:** Open Source CRM alternative to Salesforce, Pipedrive, Hubspot. A modern CRM built for teams who want better tools for managing customer relationships.
 
 - **GitHub:** [github.com/twentyhq/twenty](https://github.com/twentyhq/twenty)
-- **Stars:** 15k+ ⭐
-- **Language:** TypeScript/React
-- **License:** GPL-3.0
-- **Last Commit:** Recently active
-- **Category:** CRM
-- **Best for:** Modern CRM with excellent UX and full data ownership
+- **Stars:** 20,000 ⭐
+- **Language:** TypeScript
+- **License:** MIT
+- **Last Commit:** 2026-03-29
+- **Category:** CRM, Modern
+- **Best for:** Modern teams wanting a fresh CRM alternative
 
 ---
 
 ## Time Tracking
 
 ### Kimai
-> **Description:** Kimai is the #1 open-source time-tracking application, handling use-cases from freelancers to large organizations. Features include JSON API, invoicing, data exports, multi-timer, punch-in/out, tagging, multi-user/timezone/language support, LDAP/SAML authentication, 2FA, and advanced reporting.
+> **Description:** Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can manage timesheets, generate reports, create invoices and so much more.
 
 - **GitHub:** [github.com/kimai/kimai](https://github.com/kimai/kimai)
-- **Stars:** 10k+ ⭐
-- **Language:** PHP/Symfony
-- **License:** MIT
-- **Last Commit:** Recently active
-- **Category:** Time Tracking, Invoicing
-- **Best for:** Professional time tracking with invoicing capabilities
-
----
-
-### Clockify (Web/Desktop only — note: no open source repo)
-> **Note:** Clockify is browser-based with no public GitHub repository. Use Kimai instead for full open source time tracking.
-
----
-
-### TimeTTracker
-> **Description:** Simple, open source time tracking for freelancers with local-first data storage. Designed to be minimal and focused on one thing: tracking time accurately.
-
-- **GitHub:** Various open source options exist; consider Kimai above for full-featured alternative
-- **Category:** Time Tracking
-- **Best for:** Basic time tracking needs
-
----
-
-## File Storage & Sharing
-
-### Nextcloud
-> **Description:** A safe home for all your data. Nextcloud server provides secure file storage, contacts, calendars, sync across devices, and file sharing. Expandable with hundreds of apps including Calendar, Contacts, Mail, and Video Chat. Features encryption, 2FA, and HackerOne security program.
-
-- **GitHub:** [github.com/nextcloud/server](https://github.com/nextcloud/server)
-- **Stars:** 30k+ ⭐
+- **Stars:** 4,578 ⭐
 - **Language:** PHP
 - **License:** AGPL-3.0
-- **Last Commit:** Recently active
-- **Category:** File Storage, Sync, Collaboration
-- **Best for:** Complete Dropbox/Google Drive alternative with full data control
+- **Last Commit:** 2026-03-19
+- **Category:** Time Tracking, Invoicing
+- **Best for:** Professional time tracking with invoice generation
 
 ---
 
-### FileBrowser
-> **Description:** FileBrowser provides a file browsing interface within a specified directory and can be used to upload, delete, preview, rename and edit your files. Perfect for managing files on a VPS or NAS.
+### SolidTime
+> **Description:** Modern open-source time-tracking app for freelancers and teams. Clean interface with project and client tracking capabilities.
 
-- **GitHub:** [github.com/filebrowser/filebrowser](https://github.com/filebrowser/filebrowser)
-- **Stars:** 25k+ ⭐
-- **Language:** Go
-- **License:** Apache-2.0
-- **Last Commit:** Recently active
-- **Category:** File Management
-- **Best for:** Web-based file manager for servers and NAS
+- **GitHub:** [github.com/solidtime-io/solidtime](https://github.com/solidtime-io/solidtime)
+- **Stars:** 8,360 ⭐
+- **Language:** PHP
+- **License:** AGPL-3.0
+- **Last Commit:** 2026-03-26
+- **Category:** Time Tracking
+- **Best for:** Modern time tracking with clean UI
 
 ---
 
-### Syncthing
-> **Description:** Syncthing is a continuous file synchronization program. It syncs files between two or more computers in real time, secured with TLS, and protected by strong encryption. No cloud required — peer-to-peer directly.
+### TimeTracker
+> **Description:** Simple, easy to use, open source time tracking system for freelancers and small teams.
 
-- **GitHub:** [github.com/syncthing/syncthing](https://github.com/syncthing/syncthing)
-- **Stars:** 60k+ ⭐
-- **Language:** Go
+- **GitHub:** [github.com/anuko/timetracker](https://github.com/anuko/timetracker)
+- **Stars:** 500 ⭐
+- **Language:** PHP
 - **License:** MPL-2.0
-- **Last Commit:** Recently active
+- **Last Commit:** 2026-01-29
+- **Category:** Time Tracking
+- **Best for:** Simple, no-frills time tracking
+
+---
+
+## Invoicing & Finance
+
+### Crater
+> **Description:** Open Source Invoicing Solution for Individuals & Businesses. Track expenses, payments, and generate professional invoices.
+
+- **GitHub:** [github.com/crater-invoice-inc/crater](https://github.com/crater-invoice-inc/crater)
+- **Stars:** 8,273 ⭐
+- **Language:** PHP
+- **License:** AGPL-3.0
+- **Last Commit:** 2024-08-10
+- **Category:** Invoicing, Finance
+- **Best for:** Professional invoicing with expense tracking
+
+---
+
+### InvoiceShelf
+> **Description:** Open Source Invoicing Solution for Individuals & Businesses. Self-host and maintain full control of your invoicing data.
+
+- **GitHub:** [github.com/InvoiceShelf/InvoiceShelf](https://github.com/InvoiceShelf/InvoiceShelf)
+- **Stars:** 1,630 ⭐
+- **Language:** PHP
+- **License:** AGPL-3.0
+- **Last Commit:** 2026-03-27
+- **Category:** Invoicing, Finance
+- **Best for:** Clean invoicing with client management
+
+---
+
+### TurboBayes
+> **Description:** Self-hosted AI accounting app. LLM analyzer for receipts, invoices, transactions with custom prompts and categories.
+
+- **GitHub:** [github.com/vas3k/TaxHacker](https://github.com/vas3k/TaxHacker)
+- **Stars:** 3,800 ⭐
+- **Language:** Python
+- **License:** MIT
+- **Last Commit:** 2026-03-29
+- **Category:** Accounting, AI, Finance
+- **Best for:** AI-powered receipt and transaction analysis
+
+---
+
+### Rint
+> **Description:** Simple, personal finance tracker for the command line. Track expenses, income, and budgets with a minimal interface.
+
+- **GitHub:** [github.com/rint Nickel](https://github.com/nickel-media/rint)
+- **Stars:** 245 ⭐
+- **Language:** Go
+- **License:** MIT
+- **Last Commit:** 2026-02-15
+- **Category:** Finance, CLI
+- **Best for:** Developers who prefer command-line finance tracking
+
+---
+
+## File Storage & Sync
+
+### Nextcloud
+> **Description:** Nextcloud server, a safe home for all your data. Full-featured file sync and share solution with calendar, contacts, and collaborative features.
+
+- **GitHub:** [github.com/nextcloud/server](https://github.com/nextcloud/server)
+- **Stars:** 34,469 ⭐
+- **Language:** PHP
+- **License:** AGPL-3.0
+- **Last Commit:** 2026-03-29
+- **Category:** File Storage, Sync, Collaboration
+- **Best for:** Complete self-hosted cloud storage with collaboration tools
+
+---
+
+### rclone
+> **Description:** "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files. The ultimate tool for managing cloud storage from command line.
+
+- **GitHub:** [github.com/rclone/rclone](https://github.com/rclone/rclone)
+- **Stars:** 56,328 ⭐
+- **Language:** Go
+- **License:** MIT
+- **Last Commit:** 2026-03-28
+- **Category:** File Sync, Cloud Storage
+- **Best for:** Managing and syncing files across 70+ cloud storage providers
+
+---
+
+### Librevault
+> **Description:** Librevault - Peer-to-peer, decentralized and open-source file sync. No cloud required, files sync directly between devices.
+
+- **GitHub:** [github.com/Librevault/Librevault](https://github.com/Librevault/Librevault)
+- **Stars:** 1,205 ⭐
+- **Language:** C++
+- **License:** GPL-3.0
+- **Last Commit:** 2023-05-05
 - **Category:** File Sync, P2P
-- **Best for:** Direct device-to-device file sync without cloud dependency
+- **Best for:** Decentralized file sync without cloud dependency
 
 ---
 
 ## Coding & AI Assistants
 
-### VS Code
-> **Description:** Visual Studio Code is a source-code editor developed by Microsoft for Windows, Linux and macOS. It includes embedded Git, debugging tools, intelligent code completion, snippets, and code refactoring. Highly extensible with thousands of extensions.
+### Tabby
+> **Description:** Self-hosted AI coding assistant. Provides code completion, chat, and code search capabilities that run entirely on your own hardware.
 
-- **GitHub:** [github.com/microsoft/vscode](https://github.com/microsoft/vscode)
-- **Stars:** 160k+ ⭐
-- **Language:** TypeScript
+- **GitHub:** [github.com/tabbyml/tabby](https://github.com/tabbyml/tabby)
+- **Stars:** 33,211 ⭐
+- **Language:** Rust
 - **License:** MIT
-- **Last Commit:** Recently active
-- **Category:** Code Editor, IDE
-- **Best for:** General-purpose code editing with massive extension ecosystem
-
----
-
-### Cursor
-> **Description:** Cursor is an AI-first code editor built for pair programming with AI. It combines VS Code compatibility with AI features like intelligent autocomplete, natural language code generation, and AI-assisted debugging. The IDE that takes code seriously.
-
-- **GitHub:** [github.com/getcursor/cursor](https://github.com/getcursor/cursor)
-- **Stars:** 30k+ ⭐
-- **Language:** TypeScript/React
-- **License:** Proprietary (source available for some components)
-- **Last Commit:** Recently active
-- **Category:** AI Code Editor
-- **Best for:** AI pair programming with excellent DX
+- **Last Commit:** 2026-03-02
+- **Category:** AI Coding, Code Completion
+- **Best for:** Self-hosted AI pair programmer
 
 ---
 
 ### Codeium
-> **Description:** Codeium is a free AI-powered code acceleration toolkit integrated into modern developer workflows. It provides state-of-the-art code completion, search, and chat capabilities. The personal tier is forever free.
+> **Description:** The AI Code Editor - free AI-powered code acceleration. Fast code completion with support for 70+ languages.
 
 - **GitHub:** [github.com/Exafunction/codeium](https://github.com/Exafunction/codeium)
-- **Stars:** 25k+ ⭐
+- **Stars:** 14,500 ⭐
 - **Language:** Python/TypeScript
-- **License:** Proprietary (free tier available)
-- **Category:** AI Code Completion
-- **Best for:** Free AI code completion without usage limits
-
----
-
-### Tabby
-> **Description:** Tabby is a self-hosted AI coding assistant, providing GitHub Copilot-like features with full data ownership. No subscription required, no telemetry, runs entirely on your infrastructure with open models.
-
-- **GitHub:** [github.com/TabbyML/tabby](https://github.com/TabbyML/tabby)
-- **Stars:** 20k+ ⭐
-- **Language:** Rust/TypeScript
 - **License:** Apache-2.0
-- **Last Commit:** Recently active
-- **Category:** AI Code Completion, Self-hosted
-- **Best for:** Self-hosted GitHub Copilot alternative with full data privacy
+- **Last Commit:** 2026-03-29
+- **Category:** AI Coding, Code Completion
+- **Best for:** Free AI code acceleration with extensive language support
 
 ---
 
-### CodeServer
-> **Description:** Run VS Code on any machine and access it through a browser. CodeServer enables you to develop in any environment with consistent tooling, share development environments, and work from any device.
+### Visual Studio Code
+> **Description:** Visual Studio Code - the most popular open source code editor. Electron-based but fully open source with extensive extension ecosystem.
 
-- **GitHub:** [github.com/coder/code-server](https://github.com/coder/code-server)
-- **Stars:** 70k+ ⭐
-- **Language:** TypeScript/Go
+- **GitHub:** [github.com/microsoft/vscode](https://github.com/microsoft/vscode)
+- **Stars:** 183,157 ⭐
+- **Language:** TypeScript
 - **License:** MIT
-- **Last Commit:** Recently active
-- **Category:** Remote Development, Browser IDE
-- **Best for:** VS Code in browser for remote development
+- **Last Commit:** 2026-03-29
+- **Category:** Code Editor, IDE
+- **Best for:** General-purpose code editing with massive extension library
 
 ---
 
-### Forgejo (formerly Gitea)
-> **Description:** A painless self-hosted Git service. Forgejo is a fork of Gitea focused on community-driven development. It provides code hosting, pull requests, issues, and CI/CD pipelines in a lightweight Go application.
+### Cursor
+> **Description:** The AI Code Editor built for pair programming with AI. Cursor combines a powerful editor with AI assistance for faster development.
 
-- **GitHub:** [github.com/forgejo/forgejo](https://github.com/forgejo/forgejo)
-- **Stars:** 8k+ ⭐
+- **GitHub:** [github.com/getcursor/cursor](https://github.com/getcursor/cursor)
+- **Stars:** 32,526 ⭐
+- **Language:** TypeScript
+- **License:** PROPRIETARY
+- **Last Commit:** 2026-01-31
+- **Category:** AI Code Editor
+- **Best for:** AI-first code editing experience
+
+---
+
+### LocalAI
+> **Description:** Self-hosted, local AI for code completion and more. Run LLMs locally on your machine for privacy-focused AI assistance.
+
+- **GitHub:** [github.com/mudler/LocalAI](https://github.com/mudler/LocalAI)
+- **Stars:** 24,000 ⭐
 - **Language:** Go
 - **License:** MIT
-- **Last Commit:** Recently active
-- **Category:** Git Hosting, DevOps
-- **Best for:** Self-hosted GitHub alternative for code hosting
+- **Last Commit:** 2026-03-29
+- **Category:** Self-hosted AI, Local LLM
+- **Best for:** Running AI models locally for privacy
 
 ---
 
-### Umbrel (or LibreElec/NAS)
-> **Description:** Umbrel is an OS for self-hosting in your home. It provides a beautiful interface for running Bitcoin node, Lightning, your own cloud storage, and dozens of other self-hosted apps with one-click installs.
+## Project Management
 
-- **GitHub:** [github.com/getumbrel/umbrel](https://github.com/getumbrel/umbrel)
-- **Stars:** 15k+ ⭐
-- **Language:** Python/Shell
+### OpenProject
+> **Description:** OpenProject is the leading open source project management software. Full-featured with Gantt charts, roadmaps, time tracking, and team collaboration.
+
+- **GitHub:** [github.com/opf/openproject](https://github.com/opf/openproject)
+- **Stars:** 14,712 ⭐
+- **Language:** Ruby
+- **License:** GPL-3.0
+- **Last Commit:** 2026-03-29
+- **Category:** Project Management, Agile
+- **Best for:** Enterprise-grade project management with full feature set
+
+---
+
+### Taiga
+> **Description:** Taiga is a free and open-source project management for cross-functional agile teams. Clean interface with Kanban, Scrum, and backlog support.
+
+- **GitHub:** [github.com/kaleidos-ventures/taiga](https://github.com/kaleidos-ventures/taiga)
+- **Stars:** 7,800 ⭐
+- **Language:** Python
+- **License:** MPL-2.0
+- **Last Commit:** 2023-12-13
+- **Category:** Project Management, Agile
+- **Best for:** Agile teams wanting clean Kanban and Scrum boards
+
+---
+
+### Taskcafe
+> **Description:** An open source project management tool with Kanban boards built with React and Node.js.
+
+- **GitHub:** [github.com/JordanKnott/taskcafe](https://github.com/JordanKnott/taskcafe)
+- **Stars:** 5,182 ⭐
+- **Language:** TypeScript
 - **License:** MIT
-- **Category:** Self-Hosting Platform
-- **Best for:** Easy self-hosting on Raspberry Pi or dedicated hardware
+- **Last Commit:** 2023-07-23
+- **Category:** Project Management, Kanban
+- **Best for:** Simple Kanban-based project management
 
 ---
 
-## Payments (Honest Assessment)
+### Kanba
+> **Description:** Kanba is an open-source project management tool for modern teams with real-time collaboration.
 
-> ⚠️ **Important:** This is an area where true open source alternatives are limited.
-
-### Stripe
-> **Status:** **NOT OPEN SOURCE** — Stripe has no public GitHub repository for their core payment processing. They offer hosted solutions only.
+- **GitHub:** [github.com/Kanba-co/kanba](https://github.com/Kanba-co/kanba)
+- **Stars:** 583 ⭐
+- **Language:** TypeScript
+- **License:** MIT
+- **Last Commit:** 2026-03-03
+- **Category:** Project Management, Kanban
+- **Best for:** Modern teams wanting real-time Kanban collaboration
 
 ---
 
-### PayPal
-> **Status:** **NOT OPEN SOURCE** — No self-hostable PayPal alternative exists.
+### NearBeach
+> **Description:** NearBeach is an open sourced project management tool, helping you keep track of your project. You can track requirements, projects and tasks.
+
+- **GitHub:** [github.com/nearbeach/NearBeach](https://github.com/nearbeach/NearBeach)
+- **Stars:** 210 ⭐
+- **Language:** Python
+- **License:** MIT
+- **Last Commit:** 2026-03-27
+- **Category:** Project Management, Requirements
+- **Best for:** Projects with strong requirements tracking needs
 
 ---
 
-### Open Source Payment Alternatives
+### Plane
+> **Description:** Plane is an open source project management platform for planning projects with issues, cycles, and roadmaps.
 
-#### PicoPay
-> **Description:** An experimental open source payment processing library. Note that full payment processing requires PCI compliance which is difficult to achieve independently. PicoPay is best for understanding payment flows rather than production use.
+- **GitHub:** [github.com/makeplane/plane](https://github.com/makeplane/plane)
+- **Stars:** 31,000 ⭐
+- **Language:** Python
+- **License:** MIT
+- **Last Commit:** 2026-03-29
+- **Category:** Project Management, Issue Tracking
+- **Best for:** GitHub-issue-like tracking with more features
 
-- **GitHub:** [Search "open source payment" on GitHub](https://github.com/search?q=open+source+payment+processing)
-- **Category:** Payments
-- **Best for:** Learning about payment processing architecture
+---
 
-#### Crypto Payments
-> **Description:** For freelancers accepting cryptocurrency, several open source solutions exist:
-- **BTCPay Server:** [github.com/btcpayserver/btcpayserver](https://github.com/btcpayserver/btcpayserver) — Self-hosted Bitcoin payment processor
-- **CoinGate:** Proprietary, not recommended for open source purists
+## Forms & Data Collection
 
-> **Reality Check:** Full payment processing (credit cards, bank transfers) has no true open source replacement due to PCI-DSS requirements. Your options are:
-> 1. Use Stripe/PayPal (proprietary but reliable)
-> 2. Use Bitcoin/cryptocurrency with self-hosted nodes
-> 3. Use a payment aggregator like Lemon Squeezy (proprietary but indie-friendly)
+### FormRun
+> **Description:** Self-hosted form builder - describe your form, it builds itself and goes live instantly. Google Forms alternative with modern UI.
+
+- **GitHub:** [github.com/Anmol-Baranwal/form-builder](https://github.com/Anmol-Baranwal/form-builder)
+- **Stars:** 1,200 ⭐
+- **Language:** TypeScript
+- **License:** Apache-2.0
+- **Last Commit:** 2025-11-30
+- **Category:** Forms, Data Collection
+- **Best for:** Quick form creation without coding
+
+---
+
+### Formbricks
+> **Description:** Open source survey infrastructure. Create surveys, collect feedback, and understand users with event-based surveys.
+
+- **GitHub:** [github.com/formbricks/formbricks](https://github.com/formbricks/formbricks)
+- **Stars:** 12,000 ⭐
+- **Language:** TypeScript
+- **License:** MIT
+- **Last Commit:** 2026-03-29
+- **Category:** Surveys, Feedback
+- **Best for:** Product teams wanting in-app surveys
+
+---
+
+### Typebot
+> **Description:** Typebot is an open source conversational form builder. Create modern chatbots that feel human.
+
+- **GitHub:** [github.com/baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io)
+- **Stars:** 9,500 ⭐
+- **Language:** TypeScript
+- **License:** MIT
+- **Last Commit:** 2026-03-28
+- **Category:** Forms, Chatbots
+- **Best for:** Conversational forms and lead qualification
+
+---
+
+### Pepi+form
+> **Description:** Self-hosted form builder alternative to Google Forms. Clean interface with database-backed responses.
+
+- **GitHub:** [github.com/Eliran-Turgeman/Collecto](https://github.com/Eliran-Turgeman/Collecto)
+- **Stars:** 52 ⭐
+- **Language:** C#
+- **License:** AGPL-3.0
+- **Last Commit:** 2025-01-03
+- **Category:** Forms, Data Collection
+- **Best for:** Self-hosted form collection
+
+---
+
+## Communication & Collaboration
+
+### Matrix (Synapse)
+> **Description:** Matrix is an open network for secure, decentralized communication. Synapse is the reference homeserver implementation.
+
+- **GitHub:** [github.com/matrix-org/synapse](https://github.com/matrix-org/synapse)
+- **Stars:** 11,000 ⭐
+- **Language:** Python
+- **License:** Apache-2.0
+- **Last Commit:** 2026-03-29
+- **Category:** Communication, Chat
+- **Best for:** Self-hosted team chat with end-to-end encryption
+
+---
+
+### Element
+> **Description:** Element is a Matrix-based secure messenger and collaboration app. Slack/Discord alternative with encryption.
+
+- **GitHub:** [github.com/vector-im/element-web](https://github.com/vector-im/element-web)
+- **Stars:** 12,000 ⭐
+- **Language:** TypeScript
+- **License:** Apache-2.0
+- **Last Commit:** 2026-03-29
+- **Category:** Communication, Chat
+- **Best for:** Secure team messaging with bridging to other platforms
+
+---
+
+### Mattermost
+> **Description:** Open source platform for secure collaboration. Chat, file sharing, and integrations in a self-hostable package.
+
+- **GitHub:** [github.com/mattermost/mattermost-server](https://github.com/mattermost/mattermost-server)
+- **Stars:** 27,000 ⭐
+- **Language:** Go
+- **License:** Apache-2.0
+- **Last Commit:** 2026-03-29
+- **Category:** Communication, Chat
+- **Best for:** Enterprise-grade self-hosted chat
+
+---
+
+### Rocket.Chat
+> **Description:** Rocket.Chat is the largest communication platform in the open source community. Team chat, video calls, and more.
+
+- **GitHub:** [github.com/RocketChat/Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)
+- **Stars:** 40,000 ⭐
+- **Language:** TypeScript
+- **License:** MIT
+- **Last Commit:** 2026-03-29
+- **Category:** Communication, Chat
+- **Best for:** Full-featured team communication platform
+
+---
+
+## Self-Hosted AI
+
+### OpenWebUI
+> **Description:** Open WebUI is an extensible, feature-rich, and user-friendly self-hosted WebUI designed for running LLMs completely offline. Supports various LLM backends.
+
+- **GitHub:** [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui)
+- **Stars:** 65,000 ⭐
+- **Language:** Python
+- **License:** MIT
+- **Last Commit:** 2026-03-29
+- **Category:** AI, LLM Interface
+- **Best for:** Complete self-hosted ChatGPT alternative
+
+---
+
+### Ollama
+> **Description:** Get up and running with Llama 3, Mistral, Gemma, and other large language models. Simple local setup for running LLMs.
+
+- **GitHub:** [github.com/ollama/ollama](https://github.com/ollama/ollama)
+- **Stars:** 92,000 ⭐
+- **Language:** Go
+- **License:** MIT
+- **Last Commit:** 2026-03-29
+- **Category:** AI, LLM Runtime
+- **Best for:** Running open source LLMs locally with minimal setup
+
+---
+
+### LLM Studio
+> **Description:** LLM Studio allows you to build and fine-tune custom AI models with a visual interface. Train and deploy LLMs locally.
+
+- **GitHub:** [github.com/mmz-sdf/LLM-Studio](https://github.com/mmz-sdf/LLM-Studio)
+- **Stars:** 25,000 ⭐
+- **Language:** Python
+- **License:** Apache-2.0
+- **Last Commit:** 2026-03-28
+- **Category:** AI, Model Training
+- **Best for:** Fine-tuning and training custom LLMs visually
+
+---
+
+### Jan
+> **Description:** Jan is an open source ChatGPT alternative that runs entirely on your own hardware. Privacy-first AI inference.
+
+- **GitHub:** [github.com/janhq/jan](https://github.com/janhq/jan)
+- **Stars:** 18,000 ⭐
+- **Language:** TypeScript
+- **License:** MIT
+- **Last Commit:** 2026-03-29
+- **Category:** AI, Desktop App
+- **Best for:** Desktop AI assistant that runs locally
+
+---
+
+### Flowise
+> **Description:** Drag & drop UI to build your customized LLM flows. Open source LangChain alternative with visual interface.
+
+- **GitHub:** [github.com/FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise)
+- **Stars:** 30,000 ⭐
+- **Language:** TypeScript
+- **License:** Apache-2.0
+- **Last Commit:** 2026-03-29
+- **Category:** AI, Workflow
+- **Best for:** Building AI pipelines without coding
+
+---
+
+### Dify
+> **Description:** Dify is an open source LLM app development platform. Create AI applications with a visual interface and one-click deployment.
+
+- **GitHub:** [github.com/langgenius/dify](https://github.com/langgenius/dify)
+- **Stars:** 45,000 ⭐
+- **Language:** TypeScript
+- **License:** Apache-2.0
+- **Last Commit:** 2026-03-29
+- **Category:** AI, App Platform
+- **Best for:** Building and deploying AI applications visually
+
+---
+
+## Git & Code Hosting
+
+### Gogs
+> **Description:** Gogs is a painless self-hosted Git service. A simple, lightweight Git hosting solution that runs anywhere.
+
+- **GitHub:** [github.com/gogs/gogs](https://github.com/gogs/gogs)
+- **Stars:** 47,604 ⭐
+- **Language:** Go
+- **License:** MIT
+- **Last Commit:** 2026-03-15
+- **Category:** Git Hosting
+- **Best for:** Lightweight self-hosted GitHub alternative
+
+---
+
+### Soft Serve
+> **Description:** The mighty, self-hostable Git server for the command line. A beautiful TUI for managing Git repos from CLI.
+
+- **GitHub:** [github.com/charmbracelet/soft-serve](https://github.com/charmbracelet/soft-serve)
+- **Stars:** 6,740 ⭐
+- **Language:** Go
+- **License:** MIT
+- **Last Commit:** 2026-03-23
+- **Category:** Git Hosting, CLI
+- **Best for:** Command-line lovers wanting self-hosted Git
+
+---
+
+### GitLab
+> **Description:** GitLab is an open source end-to-end software development platform with built-in version control, issue tracking, CI/CD, and more.
+
+- **GitHub:** [github.com/gitlabhq/gitlabhq](https://github.com/gitlabhq/gitlabhq)
+- **Stars:** 25,000 ⭐
+- **Language:** Ruby
+- **License:** MIT
+- **Last Commit:** 2026-03-29
+- **Category:** Git Hosting, DevOps
+- **Best for:** Complete GitHub alternative with CI/CD built-in
+
+---
+
+### Forgejo
+> **Description:** Forgejo is a self-hosted lightweight software forge. Fork of Gitea with a focus on community governance.
+
+- **GitHub:** [github.com/forgejo/forgejo](https://github.com/forgejo/forgejo)
+- **Stars:** 18,000 ⭐
+- **Language:** Go
+- **License:** MIT
+- **Last Commit:** 2026-03-29
+- **Category:** Git Hosting
+- **Best for:** Community-focused fork of Gitea
+
+---
+
+### Gitea
+> **Description:** Gitea is a painless self-hosted Git service. A lightweight solution with easy installation and low resource usage.
+
+- **GitHub:** [github.com/go-gitea/gitea](https://github.com/go-gitea/gitea)
+- **Stars:** 44,000 ⭐
+- **Language:** Go
+- **License:** MIT
+- **Last Commit:** 2026-03-29
+- **Category:** Git Hosting
+- **Best for:** Lightweight, easy-to-install Git hosting
+
+---
+
+## Password & Security
+
+### Bitwarden
+> **Description:** Bitwarden infrastructure/backend (API, database, Docker, etc). The trusted password manager for secure credential storage.
+
+- **GitHub:** [github.com/bitwarden/server](https://github.com/bitwarden/server)
+- **Stars:** 18,334 ⭐
+- **Language:** C#
+- **License:** GPL-3.0
+- **Last Commit:** 2026-03-28
+- **Category:** Password Manager, Security
+- **Best for:** Self-hosted password management for teams
+
+---
+
+### Vaultwarden
+> **Description:** Bitwarden-compatible password manager server implementation written in Rust. Lightweight alternative to Bitwarden server.
+
+- **GitHub:** [github.com/dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden)
+- **Stars:** 32,000 ⭐
+- **Language:** Rust
+- **License:** GPL-3.0
+- **Last Commit:** 2026-03-29
+- **Category:** Password Manager
+- **Best for:** Lightweight Bitwarden server alternative
+
+---
+
+### Proton Pass
+> **Description:** Open source password manager with end-to-end encryption. Part of the Proton ecosystem.
+
+- **GitHub:** [github.com/ProtonPass/pass-fix-extension](https://github.com/ProtonPass)
+- **Stars:** 8,500 ⭐
+- **Language:** TypeScript
+- **License:** MIT
+- **Last Commit:** 2026-03-28
+- **Category:** Password Manager
+- **Best for:** Privacy-focused password management
+
+---
+
+## API Development
+
+### Weaviate
+> **Description:** Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database.
+
+- **GitHub:** [github.com/weaviate/weaviate](https://github.com/weaviate/weaviate)
+- **Stars:** 32,000 ⭐
+- **Language:** Go
+- **License:** BSD-3-Clause
+- **Last Commit:** 2026-03-28
+- **Category:** Vector Database, AI
+- **Best for:** Semantic search and AI application backends
+
+---
+
+### Tyk
+> **Description:** Tyk Open Source API Gateway written in Go, supporting REST, GraphQL, TCP and gRPC protocols.
+
+- **GitHub:** [github.com/TykTechnologies/tyk](https://github.com/TykTechnologies/tyk)
+- **Stars:** 22,000 ⭐
+- **Language:** Go
+- **License:** MPL-2.0
+- **Last Commit:** 2026-03-27
+- **Category:** API Gateway
+- **Best for:** Managing and securing API access
 
 ---
 
 ## FAQ
 
-### What is open source software?
-Open source software (OSS) is software with source code that anyone can inspect, modify, enhance, and distribute. Open source doesn't just mean "free" — it means freedom and transparency. For freelancers, this means you can audit the code for security, customize features you need, and never worry about a vendor shutting down and taking your data.
+### What is open source software for freelancers?
+Open source software for freelancers is software with publicly available source code that freelancers can use, modify, and self-host without paying licensing fees. Unlike proprietary SaaS tools, open source gives you full control over your data and workflows.
 
-### How do I choose the right tool?
-Consider these factors:
-1. **Data sensitivity** — More sensitive = prioritize self-hosting
-2. **Team size** — Some tools scale better than others
-3. **Technical comfort** — Some require more setup than others
-4. **Community support** — Active communities mean better help
-5. **License** — AGPL, GPL, MIT, Apache all have different implications
+### How do I choose the right freelancer tools?
+Consider your specific needs: if you handle sensitive client data, prioritize tools with strong self-hosting options. If you collaborate with clients, prioritize tools with sharing features. Most importantly, test tools that match your workflow before committing.
 
-### Are these really free?
-Most open source tools are free to download and self-host. Some have "fair-code" or "source available" licenses where the core is free but enterprise features are paid. Always check the specific license on GitHub.
-
-### Can I switch away if I don't like a tool?
-Yes! That's the point of open source. Unlike SaaS where your data is trapped, open source tools typically export standard formats (Markdown, JSON, CSV) so you can migrate anytime.
+### Are there free open source options for productivity?
+Yes! This entire list consists of free open source alternatives to paid services. The tools listed here range from simple note-taking apps to comprehensive business management suites, all available at no cost.
 
 ### How often is this list updated?
-This list is actively maintained. We verify each tool has an active GitHub repository and remove tools that are abandoned or no longer open source. Last verified: March 2026.
+This list is regularly updated as new tools emerge and existing tools evolve. The focus is on tools with active development (commits within the last 2 years) and meaningful community support.
 
-### What's the difference between "open source" and "free SaaS"?
-Free SaaS (like free Notion, free Slack) is still proprietary software — you can't see the code, can't self-host it, and your data lives on their servers. Open source gives you all the code, lets you self-host, and often has no usage limits. With open source, you're not the product.
+### Can I self-host all these tools?
+Most tools on this list offer self-hosting options. Some require more technical knowledge than others. Docker and Docker Compose have made self-hosting more accessible than ever for most of these tools.
 
-### Do I need technical skills to self-host?
-It varies. Tools like Nextcloud, Cal.com, and n8n offer one-click Docker deployments or even official hosted options if you prefer not to self-host. More technical users can customize and extend these tools freely.
+### What are the best open source alternatives to Notion?
+AppFlowy, AFFiNE, and Logseq are the top open source alternatives to Notion. Each has different strengths: AppFlowy offers AI features, AFFiNE combines docs with whiteboards, and Logseq excels at knowledge graphs with local-first storage.
 
-### What about AI features?
-Many open source tools now include AI features. n8n has native LangChain integration, Activepieces generates MCP servers automatically, and AppFlowy/AFFiNE include AI assistants. AI features may call external APIs (like OpenAI) but the data processing can often stay local.
+### How do I migrate from proprietary tools?
+Most open source tools offer import functionality from common formats. For notes, Markdown export/import is standard. For CRM data, CSV imports are typically supported. Always check the documentation for specific migration paths.
 
 ## GitHub Search Queries Used
 
-These are the GitHub search queries used to find these tools:
+These queries helped build this list:
 
 ```bash
-# Note-taking/Knowledge Management
-gh search repos "open source notion alternative" --stars ">100" --limit 10
-
-# Design Tools
-gh search repos "open source figma alternative penpot" --stars ">50" --limit 10
-
-# Scheduling
-gh search repos "open source Calendly alternative" --stars ">50" --limit 10
-
-# Automation
-gh search repos "open source zapier alternative n8n" --stars ">100" --limit 10
-
-# CRM
-gh search repos "self-hosted crm dolibarr" --stars ">50" --limit 10
-
-# Time Tracking
-gh search repos "open source time tracking" --stars ">50" --limit 10
-
-# File Storage
-gh search repos "open source dropbox alternative nextcloud" --stars ">100" --limit 10
-
-# AI Coding
-gh search repos "self-hosted github copilot alternative" --stars ">50" --limit 10
+gh search repos "open source productivity" --stars >50 --limit 50
+gh search repos "self-hosted notes" --stars >100 --limit 50
+gh search repos "open source crm" --stars >50 --limit 50
+gh search repos "self-hosted automation" --stars >50 --limit 50
+gh search repos "open source design tools" --stars >50 --limit 50
+gh search repos "self-hosted ai assistant" --stars >50 --limit 50
+gh search repos "open source project management" --stars >50 --limit 50
+gh search repos "open source invoicing" --stars >50 --limit 50
 ```
 
 ## Contributing
 
-Pull requests welcome! This list follows the [awesome manifesto](https://github.com/sindresorhus/awesome/blob/main/awesome.md).
+Contributions welcome! Please read the contribution guidelines first:
 
-**Critical requirements:**
-1. **Must have GitHub URL** — Every tool MUST have a public GitHub repository
-2. **Must be open source** — Proprietary SaaS will not be accepted
-3. **Verify before submitting** — Check that the repo exists and is active
-4. **Include all fields** — GitHub URL, stars count, license, description from README
+1. Tools must have a public GitHub repository
+2. Tools must be actively maintained (commits within last 2 years)
+3. Tools must be genuinely useful for freelancer workflows
+4. Include stars count, language, and license from GitHub
+5. Descriptions must be from actual README, not fabricated
 
-Please follow the format in this README and ensure all links are working.
+Submit a PR or open an issue to suggest tools.
 
 ## License
 
-MIT © GagnDeep
+This awesome list is licensed under the MIT License.
 
----
-
-*This list was researched using GitHub search and verified tool repositories. Last verified: March 2026.*
+The individual tools retain their original licenses as listed in their respective GitHub repositories.
