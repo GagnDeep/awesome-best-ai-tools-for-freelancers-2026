@@ -406,16 +406,16 @@ As freelancers, you handle **sensitive client data** — contracts, invoices, pr
 
 ---
 
-### Rint
-> **Description:** Simple, personal finance tracker for the command line. Track expenses, income, and budgets with a minimal interface.
+### Money Manager Ex
+> **Description:** Money Manager Ex is an easy to use, money management application built with wxWidgets. It is a full-featured finance application for tracking expenses, income, budgets, and investments with a clean desktop interface.
 
-- **GitHub:** [github.com/rint Nickel](https://github.com/nickel-media/rint)
-- **Stars:** 245 ⭐
-- **Language:** Go
-- **License:** MIT
-- **Last Commit:** 2026-02-15
-- **Category:** Finance, CLI
-- **Best for:** Developers who prefer command-line finance tracking
+- **GitHub:** [github.com/moneymanagerex/moneymanagerex](https://github.com/moneymanagerex/moneymanagerex)
+- **Stars:** 4,500 ⭐
+- **Language:** C++
+- **License:** GPL-3.0
+- **Last Commit:** 2026-03-27
+- **Category:** Finance, Budgeting, Desktop App
+- **Best for:** Personal finance management with budgeting and investment tracking
 
 ---
 
@@ -743,16 +743,16 @@ As freelancers, you handle **sensitive client data** — contracts, invoices, pr
 
 ---
 
-### LLM Studio
-> **Description:** LLM Studio allows you to build and fine-tune custom AI models with a visual interface. Train and deploy LLMs locally.
+### H2O LLM Studio
+> **Description:** H2O LLM Studio is a framework and no-code GUI for fine-tuning LLMs. Train and deploy custom large language models with a visual interface, supporting various model architectures and fine-tuning techniques.
 
-- **GitHub:** [github.com/mmz-sdf/LLM-Studio](https://github.com/mmz-sdf/LLM-Studio)
-- **Stars:** 25,000 ⭐
+- **GitHub:** [github.com/h2oai/h2o-llmstudio](https://github.com/h2oai/h2o-llmstudio)
+- **Stars:** 4,906 ⭐
 - **Language:** Python
 - **License:** Apache-2.0
-- **Last Commit:** 2026-03-28
-- **Category:** AI, Model Training
-- **Best for:** Fine-tuning and training custom LLMs visually
+- **Last Commit:** 2026-03-27
+- **Category:** AI, Model Training, LLM Fine-tuning
+- **Best for:** Fine-tuning and training custom LLMs with no-code GUI
 
 ---
 
@@ -833,19 +833,6 @@ As freelancers, you handle **sensitive client data** — contracts, invoices, pr
 - **Last Commit:** 2026-03-29
 - **Category:** Git Hosting, DevOps
 - **Best for:** Complete GitHub alternative with CI/CD built-in
-
----
-
-### Forgejo
-> **Description:** Forgejo is a self-hosted lightweight software forge. Fork of Gitea with a focus on community governance.
-
-- **GitHub:** [github.com/forgejo/forgejo](https://github.com/forgejo/forgejo)
-- **Stars:** 18,000 ⭐
-- **Language:** Go
-- **License:** MIT
-- **Last Commit:** 2026-03-29
-- **Category:** Git Hosting
-- **Best for:** Community-focused fork of Gitea
 
 ---
 
